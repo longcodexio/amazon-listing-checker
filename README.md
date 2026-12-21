@@ -1,6 +1,6 @@
 # Amazon Listing Compliance Checker
 
-Checks Amazon US product listings against the 2026 Seller Central rules **before** you upload them, then exports seller-ready files. Pure Python standard library, no dependencies, 56 automated tests.
+Checks Amazon US product listings against the 2026 Seller Central rules **before** you upload them, then exports seller-ready files. Pure Python standard library, no dependencies, 59 automated tests.
 
 ## Why
 
