@@ -1,0 +1,33 @@
+{
+  "sku": "BOT-001",
+  "brand": "Brookline",
+  "product_type": "Insulated Water Bottle",
+  "facts": [
+    {"text": "Insulated stainless steel water bottle", "source": "input/product-notes.txt"},
+    {"text": "Capacity 24 oz", "source": "input/product-notes.txt"},
+    {"text": "Color of this listing: Sage Green (Navy sold separately)", "source": "input/product-notes.txt"},
+    {"text": "Keeps drinks cold up to 24 hours, hot up to 12 hours (supplier test report)", "source": "input/product-notes.txt"},
+    {"text": "Double-wall vacuum insulation", "source": "input/product-notes.txt"},
+    {"text": "18/8 stainless steel", "source": "input/product-notes.txt"},
+    {"text": "Leak-proof flip lid with carry loop", "source": "input/product-notes.txt"},
+    {"text": "Fits most car cup holders", "source": "input/product-notes.txt"},
+    {"text": "BPA-free lid", "source": "input/product-notes.txt"},
+    {"text": "Hand wash recommended", "source": "input/product-notes.txt"}
+  ],
+  "variant": {"color": "Sage Green", "size": "24 oz", "quantity": null},
+  "target_customer": "Gym-goers and hikers",
+  "use_cases": ["gym", "hiking"],
+  "keywords": {
+    "primary": ["insulated water bottle", "stainless steel water bottle", "24 oz water bottle"],
+    "secondary": ["thermos", "flask", "canteen", "tumbler", "hiking", "gym", "sports"]
+  },
+  "must_avoid": ["best"],
+  "open_questions": [
+    "Is the bottle dishwasher safe? Your notes say hand wash is recommended, so the listing currently does not mention the dishwasher.",
+    "Is the whole bottle BPA-free, or only the lid? The listing currently says the lid is BPA-free.",
+    "Does the packaging state the 24-hour cold / 12-hour hot performance? Amazon asks that performance claims be supported on the packaging.",
+    "How many bottles are in one unit (single bottle or multi-pack)?",
+    "What are the bottle's dimensions and weight? These help buyers check cup-holder fit.",
+    "Do you have a SKU for this product? We used BOT-001 as a placeholder."
+  ]
+}
